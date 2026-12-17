@@ -1,0 +1,8 @@
+test_health (__main__.TestAPI.test_health) ... ok
+test_inicio (__main__.TestAPI.test_inicio) ... ok
+test_recurso_inexistente (__main__.TestAPI.test_recurso_inexistente) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK
